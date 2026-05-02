@@ -25,6 +25,6 @@ I’m a software developer who enjoys building practical products, learning new 
 
 ## GitHub stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vkamble61&show_icons=true&hide_title=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vkamble61&show_icons=true&hide_title=true&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vkamble61&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vkamble61&layout=compact&langs_count=6&bg_color=F5E6D3&title_color=8B0000&text_color=580000&border_color=8B0000&hide_border=false&cache_seconds=86400)
