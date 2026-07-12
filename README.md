@@ -4,7 +4,7 @@ I’m a software developer who enjoys building practical products, learning new 
 
 - 🌍 Location: London, UK
 - 🎯 Focus: Building from idea to deployment with vibe-coding tools
-- 🌱 Currently learning: Agentic AI, especially IBM Bob and AWS Kiro
+- 🌱 Currently learning: Agentic AI, especially Claude Code, IBM Bob and AWS Kiro
 - 🤝 Open to: collaboration on interesting open-source and real-world projects
 
 ## About me
@@ -19,4 +19,4 @@ I’m a software developer who enjoys building practical products, learning new 
 - **Frontend:** React, HTML, CSS, Tailwind
 - **Backend:** Node.js, Express, Spring Boot 
 - **Databases:** MySQL, MongoDB 
-- **Tools & Platforms:** Git, Docker, Linux, CI/CD, Lovable
+- **Tools & Platforms:** Git, Docker, Linux, CI/CD, Lovable, Azure
